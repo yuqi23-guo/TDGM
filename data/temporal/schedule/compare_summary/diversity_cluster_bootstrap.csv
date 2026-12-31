@@ -1,0 +1,17 @@
+contrast,metric,mean,ci_low,ci_high,pockets
+numerical_shadow,diversity,0.0,0.0,0.0,18
+numerical_shadow,unique_fraction,0.0,0.0,0.0,20
+uniform_peak_vs_prior,diversity,-0.0043103559524888535,-0.020097002853722814,0.010104453707962506,16
+uniform_peak_vs_prior,unique_fraction,0.0,0.0,0.0,20
+uniform_budget30_vs_prior,diversity,0.001743859036683874,-0.0110608623054871,0.013318018915442289,18
+uniform_budget30_vs_prior,unique_fraction,0.0,0.0,0.0,20
+window_50_80_vs_prior,diversity,0.0032885214999173054,-0.003748908536123001,0.011033510591830616,17
+window_50_80_vs_prior,unique_fraction,0.0,0.0,0.0,20
+window_50_80_vs_budget30,diversity,-0.0009497938372536195,-0.012844254975460963,0.01083448745959852,18
+window_50_80_vs_budget30,unique_fraction,0.0,0.0,0.0,20
+uniform_budget20_vs_prior,diversity,0.0034838736692090902,-0.003325380275467699,0.010095988904117637,17
+uniform_budget20_vs_prior,unique_fraction,0.0,0.0,0.0,20
+window_70_90_vs_prior,diversity,0.00426794776297872,-0.0030195970992610496,0.010353422178310994,17
+window_70_90_vs_prior,unique_fraction,0.0,0.0,0.0,20
+window_70_90_vs_budget20,diversity,0.0007840740937696299,-0.006851938388558496,0.008323150067087065,17
+window_70_90_vs_budget20,unique_fraction,0.0,0.0,0.0,20

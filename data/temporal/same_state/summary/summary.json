@@ -1,0 +1,89 @@
+{
+  "completed_blocks": 120,
+  "pockets": 20,
+  "states_per_stage": 120,
+  "eligibility": [
+    {
+      "stage": 10,
+      "mean": 0.8416666666666668,
+      "ci_low": 0.7000000000000001,
+      "ci_high": 0.95,
+      "pockets": 20,
+      "states": 120,
+      "active_states": 101
+    },
+    {
+      "stage": 30,
+      "mean": 0.775,
+      "ci_low": 0.6333333333333334,
+      "ci_high": 0.8916666666666668,
+      "pockets": 20,
+      "states": 120,
+      "active_states": 93
+    },
+    {
+      "stage": 50,
+      "mean": 0.7,
+      "ci_low": 0.575,
+      "ci_high": 0.8166666666666668,
+      "pockets": 20,
+      "states": 120,
+      "active_states": 84
+    },
+    {
+      "stage": 70,
+      "mean": 0.6666666666666666,
+      "ci_low": 0.5333333333333334,
+      "ci_high": 0.7916666666666667,
+      "pockets": 20,
+      "states": 120,
+      "active_states": 80
+    },
+    {
+      "stage": 90,
+      "mean": 0.6666666666666666,
+      "ci_low": 0.5333333333333333,
+      "ci_high": 0.7916666666666667,
+      "pockets": 20,
+      "states": 120,
+      "active_states": 80
+    }
+  ],
+  "shadow_drift": [
+    {
+      "stage": 10,
+      "n": 120,
+      "median": 2.5033950805664062e-06,
+      "maximum": 0.0002715587615966
+    },
+    {
+      "stage": 30,
+      "n": 120,
+      "median": 1.430511474609375e-06,
+      "maximum": 0.0001380443572998
+    },
+    {
+      "stage": 50,
+      "n": 120,
+      "median": 7.599592208862305e-07,
+      "maximum": 5.3048133850097656e-05
+    },
+    {
+      "stage": 70,
+      "n": 120,
+      "median": 4.76837158203125e-07,
+      "maximum": 1.430511474609375e-06
+    },
+    {
+      "stage": 90,
+      "n": 120,
+      "median": 1.1920928955078125e-07,
+      "maximum": 4.76837158203125e-07
+    }
+  ],
+  "interpretation_boundary": [
+    "Development causal diagnosis only; not held-out endpoint confirmation.",
+    "All-state estimates are primary. Active-only estimates are conditional diagnostics.",
+    "Pocket is the independent clustering unit."
+  ]
+}

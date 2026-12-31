@@ -1,0 +1,5 @@
+Condition,Joint_n,Joint_pct,Steric_pct,Valid_pct,Bond_MAE_A,minPL_A,Clash25,QED_aw
+"Uniform, raw",129,29.86,36.34,75.46,0.149,1.787,0.317,0.263
+"Uniform, projected",136,31.48,35.88,74.31,0.142,1.786,0.316,0.26
+"Late, raw",83,19.21,43.29,73.15,0.177,1.969,0.283,0.254
+"Late, projected (TDGM)",130,30.09,43.29,74.31,0.153,1.948,0.286,0.259

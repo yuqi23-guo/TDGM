@@ -1,0 +1,78 @@
+{
+  "active_steps": 9632,
+  "all_steps": 15000,
+  "pockets": 50,
+  "active_atom_norm_mean": 0.009894770250095927,
+  "active_atom_norm_sd_across_steps": 0.0005988149505799468,
+  "active_atom_norm_min": 1.1068664207414258e-05,
+  "active_atom_norm_max": 0.010000200010836124,
+  "spearman_energy_vs_mean_active_atom_norm": {
+    "rho": 0.02007000921583991,
+    "p": 0.04887635290823428
+  },
+  "spearman_energy_vs_active_atom_count": {
+    "rho": 0.8673899311505671,
+    "p": 0.0
+  },
+  "spearman_energy_vs_total_correction_norm": {
+    "rho": 0.8643472207569093,
+    "p": 0.0
+  },
+  "spearman_energy_vs_drop_per_path": {
+    "rho": 0.9883474902722588,
+    "p": 0.0
+  },
+  "bins": [
+    {
+      "severity_bin": "(-0.00099999999999882, 8.7e-06]",
+      "n": 1927,
+      "energy_before_mean": 2.6756788264147303e-06,
+      "active_atoms_mean": 1.4094447327451998,
+      "total_correction_norm_mean": 0.01130438670252775,
+      "mean_active_atom_norm_mean": 0.00975529909528023,
+      "energy_drop_mean": 3.66922629857219e-07,
+      "drop_per_path_mean": 3.128247724753133e-05
+    },
+    {
+      "severity_bin": "(8.7e-06, 5.18e-05]",
+      "n": 1926,
+      "energy_before_mean": 2.5432176843313305e-05,
+      "active_atoms_mean": 2.497403946002077,
+      "total_correction_norm_mean": 0.015009040909462442,
+      "mean_active_atom_norm_mean": 0.009897196871157917,
+      "energy_drop_mean": 1.5927974412741544e-06,
+      "drop_per_path_mean": 0.00010648353552027137
+    },
+    {
+      "severity_bin": "(5.18e-05, 0.000182]",
+      "n": 1926,
+      "energy_before_mean": 0.00010516365709408322,
+      "active_atoms_mean": 3.9714434060228454,
+      "total_correction_norm_mean": 0.019104136098930583,
+      "mean_active_atom_norm_mean": 0.009901580210003386,
+      "energy_drop_mean": 4.066938122316517e-06,
+      "drop_per_path_mean": 0.00021356015224720772
+    },
+    {
+      "severity_bin": "(0.000182, 0.000643]",
+      "n": 1926,
+      "energy_before_mean": 0.00034451880810357026,
+      "active_atoms_mean": 6.726895119418484,
+      "total_correction_norm_mean": 0.025140133027281315,
+      "mean_active_atom_norm_mean": 0.009946990936128027,
+      "energy_drop_mean": 9.703842564853467e-06,
+      "drop_per_path_mean": 0.00038157183510027434
+    },
+    {
+      "severity_bin": "(0.000643, 0.00558]",
+      "n": 1927,
+      "energy_before_mean": 0.0016689295323793238,
+      "active_atoms_mean": 12.390243902439025,
+      "total_correction_norm_mean": 0.034911738006861086,
+      "mean_active_atom_norm_mean": 0.009972816030627777,
+      "energy_drop_mean": 3.5653864141054875e-05,
+      "drop_per_path_mean": 0.0010122532614494548
+    }
+  ],
+  "boundary": "Valid step-level diagnostic using energies recorded inside the sampler and saved actual vectors. It shows response scaling behavior but does not establish endpoint harm; a matched-budget adaptive comparator is still required."
+}

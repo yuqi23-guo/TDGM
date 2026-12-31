@@ -1,0 +1,11 @@
+contrast,metric,mean,ci_low,ci_high,pockets
+numerical_shadow,diversity,0.0,0.0,0.0,26
+numerical_shadow,unique_fraction,0.0,0.0,0.0,43
+uniform_peak_vs_prior,diversity,-0.0042917381718163014,-0.013715395700562467,0.0044145062923984105,23
+uniform_peak_vs_prior,unique_fraction,0.0,0.0,0.0,43
+uniform_budget30_vs_prior,diversity,-0.00628472500596852,-0.01265622679371172,-0.0005946543494381308,22
+uniform_budget30_vs_prior,unique_fraction,0.0,0.0,0.0,40
+window_50_80_vs_prior,diversity,8.904476538743802e-05,-0.0038140531581714143,0.004133131700882069,22
+window_50_80_vs_prior,unique_fraction,0.0,0.0,0.0,40
+window_50_80_vs_budget30,diversity,0.005524299944912709,-0.0001769297967176619,0.011399472916657693,22
+window_50_80_vs_budget30,unique_fraction,0.0,0.0,0.0,39

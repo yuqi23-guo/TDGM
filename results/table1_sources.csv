@@ -1,0 +1,8 @@
+Method,provenance,retained_N,reference,manuscript_table
+AR-SBDD,quoted from original publication,,"Luo et al., 2021",
+EDM,quoted from original publication,,"Hoogeboom et al., 2022",
+DiffSBDD,quoted from original publication,,"Schneuing et al., 2024",
+PMDM,evaluated in this study (original 100-pocket protocol),985,"Huang et al., 2024",Table 1
+DiffPharma,quoted from original publication,,"Sako et al., 2026",
+MolPilot,evaluated in this study (original 100-pocket protocol),,"Qiu et al., 2025",
+TDGM,evaluated in this study (original 100-pocket protocol),964,this work,Table 1

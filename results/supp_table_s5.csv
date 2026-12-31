@@ -1,0 +1,5 @@
+Panel,Compound,QED,Vina,Bond_MSE,Contacts,H_bonds
+A,TDGM-096-3,0.83,-9.66,0.029,28,1
+B,TDGM-091-9,0.77,-9.36,0.005,26,0
+C,TDGM-095-1,0.83,-8.66,0.008,26,3
+D,TDGM-093-9,0.85,-8.72,0.008,19,1

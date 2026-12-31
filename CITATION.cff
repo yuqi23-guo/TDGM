@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use TDGM, please cite the manuscript and the PMDM backbone."
+title: "TDGM: Time-Dependent Directional Guidance for Pocket-Conditioned 3D Molecular Generation"
+authors:
+  - family-names: Wang
+    given-names: Peng
+  - family-names: Guo
+    given-names: Yuqi
+  - family-names: Chen
+    given-names: Yifan
+  - family-names: Meng
+    given-names: Yajie
+  - family-names: Wang
+    given-names: Li
+  - family-names: Peng
+    given-names: Hui
+  - family-names: Fu
+    given-names: Xiangzheng
+url: "https://github.com/yuqi23-guo/TDGM"
+repository-code: "https://github.com/yuqi23-guo/TDGM"
+license: MIT
+keywords:
+  - structure-based drug design
+  - pocket-conditioned molecular generation
+  - diffusion models
+  - physics-guided sampling
+preferred-citation:
+  type: article
+  title: "TDGM: Time-Dependent Directional Guidance for Pocket-Conditioned 3D Molecular Generation"
+  authors:
+    - family-names: Wang
+      given-names: Peng
+    - family-names: Guo
+      given-names: Yuqi
+    - family-names: Chen
+      given-names: Yifan
+    - family-names: Meng
+      given-names: Yajie
+    - family-names: Wang
+      given-names: Li
+    - family-names: Peng
+      given-names: Hui
+    - family-names: Fu
+      given-names: Xiangzheng
+  journal: Bioinformatics
+  year: 2026

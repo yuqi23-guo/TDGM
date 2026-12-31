@@ -1,0 +1,15 @@
+import pathlib,json
+import numpy as np,pandas as pd,torch
+from scipy.stats import spearmanr
+BASE=pathlib.Path('/root/autodl-tmp/tdgm_schedule_confirm_20260917');rows=[]
+for block in sorted((BASE/'results').glob('p*_s*_a*')):
+ pi=int(block.name.split('_')[0][1:]);steps=json.load(open(block/'uniform_peak'/'steps.json'));tr=torch.load(block/'uniform_peak'/'trajectory.pt',map_location='cpu')
+ for k,(s,v) in enumerate(zip(steps,tr['vectors'])):
+  corr=v['v_actual'].float();an=corr.norm(dim=1);active=an>1e-8;n=int(active.sum())
+  rows.append({'pocket_index':pi,'block':block.name,'step':k,'energy_before':s['energy_before'],'energy_after':s['energy_after'],'energy_drop':s['energy_before']-s['energy_after'],'total_correction_norm':s['actual_v_norm'],'active_atom_count':n,'mean_active_atom_norm':float(an[active].mean()) if n else 0.,'sd_active_atom_norm':float(an[active].std()) if n>1 else 0.,'energy_per_active_atom_proxy':s['energy_before']/n if n else 0.,'drop_per_path':(s['energy_before']-s['energy_after'])/s['actual_v_norm'] if s['actual_v_norm']>1e-12 else 0.})
+d=pd.DataFrame(rows);active=d[d.active_atom_count>0].copy();d.to_csv(BASE/'results/summary/severity_response_steps.csv',index=False)
+active['severity_bin']=pd.qcut(active.energy_before,5,duplicates='drop');bins=active.groupby('severity_bin',observed=True).agg(n=('energy_before','size'),energy_before_mean=('energy_before','mean'),active_atoms_mean=('active_atom_count','mean'),total_correction_norm_mean=('total_correction_norm','mean'),mean_active_atom_norm_mean=('mean_active_atom_norm','mean'),energy_drop_mean=('energy_drop','mean'),drop_per_path_mean=('drop_per_path','mean')).reset_index();bins['severity_bin']=bins.severity_bin.astype(str);bins.to_csv(BASE/'results/summary/severity_response_bins.csv',index=False)
+def sp(a,b):
+ z=spearmanr(active[a],active[b],nan_policy='omit');return {'rho':float(z.statistic),'p':float(z.pvalue)}
+report={'active_steps':len(active),'all_steps':len(d),'pockets':int(d.pocket_index.nunique()),'active_atom_norm_mean':float(active.mean_active_atom_norm.mean()),'active_atom_norm_sd_across_steps':float(active.mean_active_atom_norm.std()),'active_atom_norm_min':float(active.mean_active_atom_norm.min()),'active_atom_norm_max':float(active.mean_active_atom_norm.max()),'spearman_energy_vs_mean_active_atom_norm':sp('energy_before','mean_active_atom_norm'),'spearman_energy_vs_active_atom_count':sp('energy_before','active_atom_count'),'spearman_energy_vs_total_correction_norm':sp('energy_before','total_correction_norm'),'spearman_energy_vs_drop_per_path':sp('energy_before','drop_per_path'),'bins':bins.to_dict('records'),'boundary':'Valid step-level diagnostic using energies recorded inside the sampler and saved actual vectors. It shows response scaling behavior but does not establish endpoint harm; a matched-budget adaptive comparator is still required.'}
+(BASE/'results/summary/severity_response_summary.json').write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2))

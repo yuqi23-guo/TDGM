@@ -1,0 +1,167 @@
+{
+  "means": [
+    {
+      "arm": "prior_only",
+      "mean_nearest_distance": 2.610727789402008,
+      "max_penetration": 0.5569852884610494,
+      "mean_positive_penetration": 0.27782907644907634,
+      "penetration_sq_per_atom": 0.10085261150540684,
+      "fraction_below_1.2A": 0.08633333454529445,
+      "fraction_below_1.4A": 0.12533333458006382,
+      "fraction_below_1.6A": 0.17400000082949799,
+      "fraction_below_1.8A": 0.2256666672974825
+    },
+    {
+      "arm": "uniform_peak",
+      "mean_nearest_distance": 2.7110359700520834,
+      "max_penetration": 0.2464062428474426,
+      "mean_positive_penetration": 0.14049650634328525,
+      "penetration_sq_per_atom": 0.018599471740668984,
+      "fraction_below_1.2A": 0.01566666690011819,
+      "fraction_below_1.4A": 0.0346666673074166,
+      "fraction_below_1.6A": 0.06200000097354253,
+      "fraction_below_1.8A": 0.1023333348830541
+    },
+    {
+      "arm": "window_50_80_s035",
+      "mean_nearest_distance": 2.719708681901296,
+      "max_penetration": 0.16669089357058206,
+      "mean_positive_penetration": 0.06836913876235486,
+      "penetration_sq_per_atom": 0.007469541817048366,
+      "fraction_below_1.2A": 0.004000000059604645,
+      "fraction_below_1.4A": 0.014000000258286793,
+      "fraction_below_1.6A": 0.03600000066061815,
+      "fraction_below_1.8A": 0.13733333436151346
+    }
+  ],
+  "contrasts": [
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "mean_nearest_distance",
+      "mean": 0.008672711849212646,
+      "ci_low": 0.0011797269185384116,
+      "ci_high": 0.016747126122315718,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "mean_nearest_distance",
+      "mean": 0.10898089249928794,
+      "ci_low": 0.07362972164154054,
+      "ci_high": 0.1476972848971684,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "max_penetration",
+      "mean": -0.07971534927686055,
+      "ci_low": -0.11122281632820767,
+      "ci_high": -0.05077447619040807,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "max_penetration",
+      "mean": -0.3902943948904673,
+      "ci_low": -0.4769575630029042,
+      "ci_high": -0.3052370824019115,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "mean_positive_penetration",
+      "mean": -0.07212736758093038,
+      "ci_low": -0.09386530159693211,
+      "ci_high": -0.05108669740613555,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "mean_positive_penetration",
+      "mean": -0.2094599376867215,
+      "ci_low": -0.25347685865312813,
+      "ci_high": -0.16665218027619025,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "penetration_sq_per_atom",
+      "mean": -0.011129929923620616,
+      "ci_low": -0.016930915786967222,
+      "ci_high": -0.006264910955976143,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "penetration_sq_per_atom",
+      "mean": -0.09338306968835847,
+      "ci_low": -0.1321918797710744,
+      "ci_high": -0.0586790914675791,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "fraction_below_1.2A",
+      "mean": -0.011666666840513547,
+      "ci_low": -0.019000000233451525,
+      "ci_high": -0.00566666675110658,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "fraction_below_1.2A",
+      "mean": -0.08233333448568979,
+      "ci_low": -0.11700000189244746,
+      "ci_high": -0.05133333407342435,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "fraction_below_1.4A",
+      "mean": -0.0206666670491298,
+      "ci_low": -0.03200000030299027,
+      "ci_high": -0.01100000023841858,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "fraction_below_1.4A",
+      "mean": -0.11133333432177704,
+      "ci_low": -0.15267500165663658,
+      "ci_high": -0.07400000077920656,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "fraction_below_1.6A",
+      "mean": -0.026000000312924387,
+      "ci_low": -0.036000000760580096,
+      "ci_high": -0.016666667187586425,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "fraction_below_1.6A",
+      "mean": -0.13800000016887984,
+      "ci_low": -0.18233333332215748,
+      "ci_high": -0.09733333319363495,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "fraction_below_1.8A",
+      "mean": 0.03499999947845936,
+      "ci_low": 0.024666665415590004,
+      "ci_high": 0.04666666569933295,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "fraction_below_1.8A",
+      "mean": -0.08833333293596903,
+      "ci_low": -0.11533333393434686,
+      "ci_high": -0.06299999962188305,
+      "pockets": 50
+    }
+  ]
+}

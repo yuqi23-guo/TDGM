@@ -1,0 +1,6 @@
+Metric,Strong_uniform,Window_0.035,Difference,CI_low,CI_high
+Clash energy (1e-5),10.74,4.001,-6.74,-10.87,-3.32
+Connected fraction,0.6,0.6067,0.0067,-0.06,0.0733
+Reconstructed fraction,0.62,0.6267,0.0067,-0.06,0.0733
+Correction path length,1.3545,1.1892,-0.1653,-0.2162,-0.1159
+Internal pair RMSD (A),0.2713,0.1698,-0.1016,-0.1352,-0.0709

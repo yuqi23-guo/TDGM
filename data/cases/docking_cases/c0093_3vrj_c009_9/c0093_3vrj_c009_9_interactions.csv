@@ -1,0 +1,20 @@
+type,lig_atom,lig_element,residue,protein_atom,distance
+H-bond/proximal polar,10,O,LEU5C,O,3.1541288813236545
+Hydrophobic contact,14,C,TYR74A,CE2,3.1427957299194578
+Hydrophobic contact,18,C,VAL97A,CG2,3.294549134555442
+Hydrophobic contact,1,C,TRP147A,CH2,3.3934127364645743
+Hydrophobic contact,19,C,ILE95A,CG2,3.5033939258952898
+Hydrophobic contact,9,C,VAL97A,CG1,3.5931187010729273
+Hydrophobic contact,12,C,LEU156A,CD2,3.60266526338487
+Hydrophobic contact,19,C,ILE10C,CG2,3.604280233278206
+Hydrophobic contact,12,C,LEU5C,CD2,3.6735963305730808
+Hydrophobic contact,16,C,VAL97A,CG2,3.6938373001527838
+Hydrophobic contact,15,C,TYR74A,CE2,3.7074425147262864
+Hydrophobic contact,18,C,ILE95A,CG2,3.7247339502305374
+Hydrophobic contact,3,C,LEU156A,CD2,3.725165633901398
+Hydrophobic contact,11,C,LEU156A,CD1,3.790001715039193
+Hydrophobic contact,13,C,TRP147A,CZ2,3.7988152100358863
+Hydrophobic contact,6,C,LEU156A,CD2,3.8446821715195094
+Hydrophobic contact,16,C,TRP147A,CH2,3.865410068802533
+Hydrophobic contact,4,C,TYR74A,CZ,3.879318754626899
+Hydrophobic contact,8,C,TRP147A,CH2,3.943589862041943

@@ -1,0 +1,1 @@
+Paired difference (window minus matched uniform): -62.84 ms, 95% CI [-71.15, -54.27]. Source: manuscript Supplementary Table S2.

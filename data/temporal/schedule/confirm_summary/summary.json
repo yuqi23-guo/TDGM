@@ -1,0 +1,209 @@
+{
+  "complete_rows": 750,
+  "blocks": 150,
+  "pockets": 50,
+  "arm_summary": [
+    {
+      "arm": "prior_only",
+      "n": 150,
+      "pockets": 50,
+      "reconstruction_rate": 0.5733333333333334,
+      "connected_rate": 0.5466666666666666,
+      "clash_atom_fraction": 0.22566667166848978,
+      "clash_energy": 0.0005151508869350102,
+      "min_distance": 1.4397288051247596,
+      "qed_connected": 0.5798855808923521,
+      "sa_connected": 5.48735109011789,
+      "actual_path": 0.0,
+      "active_updates": 0.0,
+      "internal_pair_rmsd_vs_prior": 0.0,
+      "diversity": 0.8839099673821996,
+      "unique_fraction": 1.0
+    },
+    {
+      "arm": "prior_shadow",
+      "n": 150,
+      "pockets": 50,
+      "reconstruction_rate": 0.5733333333333334,
+      "connected_rate": 0.5466666666666666,
+      "clash_atom_fraction": 0.22566667166848978,
+      "clash_energy": 0.0005151559975184215,
+      "min_distance": 1.4396793619791666,
+      "qed_connected": 0.5798855808923521,
+      "sa_connected": 5.48735109011789,
+      "actual_path": 0.0,
+      "active_updates": 0.0,
+      "internal_pair_rmsd_vs_prior": 0.00012387809473371665,
+      "diversity": 0.8839099673821996,
+      "unique_fraction": 1.0
+    },
+    {
+      "arm": "uniform_peak",
+      "n": 150,
+      "pockets": 50,
+      "reconstruction_rate": 0.62,
+      "connected_rate": 0.6,
+      "clash_atom_fraction": 0.10200000206629435,
+      "clash_energy": 0.00010740790182716786,
+      "min_distance": 1.7580003774166106,
+      "qed_connected": 0.5883794134185003,
+      "sa_connected": 5.523464996295232,
+      "actual_path": 1.3545356496246739,
+      "active_updates": 64.21333333333334,
+      "internal_pair_rmsd_vs_prior": 0.2713103873675391,
+      "diversity": 0.8875968044828143,
+      "unique_fraction": 1.0
+    },
+    {
+      "arm": "uniform_budget30",
+      "n": 150,
+      "pockets": 50,
+      "reconstruction_rate": 0.54,
+      "connected_rate": 0.52,
+      "clash_atom_fraction": 0.19400000266730785,
+      "clash_energy": 0.0003509389192727954,
+      "min_distance": 1.5480993237098057,
+      "qed_connected": 0.5781866883421608,
+      "sa_connected": 5.427545033906335,
+      "actual_path": 0.44988960148815144,
+      "active_updates": 67.36,
+      "internal_pair_rmsd_vs_prior": 0.12063759023996681,
+      "diversity": 0.8809372251668858,
+      "unique_fraction": 1.0
+    },
+    {
+      "arm": "window_50_80",
+      "n": 150,
+      "pockets": 50,
+      "reconstruction_rate": 0.5466666666666666,
+      "connected_rate": 0.52,
+      "clash_atom_fraction": 0.19600000326832134,
+      "clash_energy": 0.00030119007873656475,
+      "min_distance": 1.573213613629341,
+      "qed_connected": 0.577906513017577,
+      "sa_connected": 5.379861475898274,
+      "actual_path": 0.42247464645343524,
+      "active_updates": 17.986666666666668,
+      "internal_pair_rmsd_vs_prior": 0.06986156679215128,
+      "diversity": 0.8877520546673741,
+      "unique_fraction": 1.0
+    }
+  ],
+  "primary_contrasts": [
+    {
+      "contrast": "window_50_80_vs_budget30",
+      "arm_a": "window_50_80",
+      "arm_b": "uniform_budget30",
+      "metric": "raw_pl_clash_atom_fraction",
+      "mean": 0.0020000006010135007,
+      "ci_low": -0.003999998768170675,
+      "ci_high": 0.008000000417853394,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_vs_budget30",
+      "arm_a": "window_50_80",
+      "arm_b": "uniform_budget30",
+      "metric": "raw_pl_clash_energy",
+      "mean": -4.974884053623064e-05,
+      "ci_low": -8.057390394311946e-05,
+      "ci_high": -2.6038048322694106e-05,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_vs_budget30",
+      "arm_a": "window_50_80",
+      "arm_b": "uniform_budget30",
+      "metric": "connected_num",
+      "mean": 0.0,
+      "ci_low": -0.04,
+      "ci_high": 0.04,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_vs_budget30",
+      "arm_a": "window_50_80",
+      "arm_b": "uniform_budget30",
+      "metric": "reconstruction_num",
+      "mean": 0.006666666666666666,
+      "ci_low": -0.03333333333333333,
+      "ci_high": 0.04666666666666666,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_vs_budget30",
+      "arm_a": "window_50_80",
+      "arm_b": "uniform_budget30",
+      "metric": "qed",
+      "mean": 0.0037077272265532285,
+      "ci_low": -0.012623156028223215,
+      "ci_high": 0.022064281493466818,
+      "pockets": 38
+    },
+    {
+      "contrast": "window_50_80_vs_budget30",
+      "arm_a": "window_50_80",
+      "arm_b": "uniform_budget30",
+      "metric": "sa_raw",
+      "mean": -0.1649949000186016,
+      "ci_low": -0.40138825508283493,
+      "ci_high": 0.045274921270279135,
+      "pockets": 38
+    },
+    {
+      "contrast": "window_50_80_vs_budget30",
+      "arm_a": "window_50_80",
+      "arm_b": "uniform_budget30",
+      "metric": "actual_path_length",
+      "mean": -0.027414955034716214,
+      "ci_low": -0.043496493992582444,
+      "ci_high": -0.012040253188550804,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_vs_budget30",
+      "arm_a": "window_50_80",
+      "arm_b": "uniform_budget30",
+      "metric": "nonzero_correction_updates",
+      "mean": -49.37333333333333,
+      "ci_low": -54.80666666666666,
+      "ci_high": -43.59333333333334,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_vs_budget30",
+      "arm_a": "window_50_80",
+      "arm_b": "uniform_budget30",
+      "metric": "internal_pair_rmsd_vs_prior",
+      "mean": -0.05077602344781553,
+      "ci_low": -0.07301210158747115,
+      "ci_high": -0.03169486314269759,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_vs_budget30",
+      "arm_a": "window_50_80",
+      "arm_b": "uniform_budget30",
+      "metric": "internal_pair_max_vs_prior",
+      "mean": -0.22887226263682048,
+      "ci_low": -0.3156508861780166,
+      "ci_high": -0.1537535006602605,
+      "pockets": 50
+    }
+  ],
+  "shadow_clash_delta": {
+    "contrast": "numerical_shadow",
+    "arm_a": "prior_shadow",
+    "arm_b": "prior_only",
+    "metric": "raw_pl_clash_atom_fraction",
+    "mean": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "pockets": 50
+  },
+  "interpretation_boundary": [
+    "independent confirmation relative to schedule selection; training-split status unavailable",
+    "nominal budgets matched; realized path must also be inspected",
+    "no docking or minimization"
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "summary": [
+    {
+      "arm": "prior_only",
+      "n": 150,
+      "pockets": 50,
+      "reconstruction_rate": 0.5733333333333334,
+      "connected_rate": 0.5466666666666666,
+      "clash_atom_fraction": 0.22566667166848978,
+      "clash_energy": 0.0005151508869350102,
+      "min_distance": 1.4397288051247596,
+      "qed_connected": 0.5798855808923521,
+      "sa_connected": 5.48735109011789,
+      "actual_path": 0.0,
+      "active_updates": 0.0,
+      "internal_pair_rmsd_vs_prior": 0.0,
+      "ligand_com_to_pocket_com": 0.6750650332868099,
+      "contact_pairs_4A": 136.72,
+      "contact_pairs_6A": 652.8933333333333,
+      "ligand_contact_fraction_4A": 0.9599999980131785
+    },
+    {
+      "arm": "uniform_peak",
+      "n": 150,
+      "pockets": 50,
+      "reconstruction_rate": 0.62,
+      "connected_rate": 0.6,
+      "clash_atom_fraction": 0.10200000206629435,
+      "clash_energy": 0.00010740790182716786,
+      "min_distance": 1.7580003774166106,
+      "qed_connected": 0.5883794134185003,
+      "sa_connected": 5.523464996295232,
+      "actual_path": 1.3545356496246739,
+      "active_updates": 64.21333333333334,
+      "internal_pair_rmsd_vs_prior": 0.2713103873675391,
+      "ligand_com_to_pocket_com": 0.641445556084315,
+      "contact_pairs_4A": 134.5,
+      "contact_pairs_6A": 647.9,
+      "ligand_contact_fraction_4A": 0.961333331267039
+    },
+    {
+      "arm": "window_50_80_s035",
+      "n": 150,
+      "pockets": 50,
+      "reconstruction_rate": 0.6266666666666667,
+      "connected_rate": 0.6066666666666667,
+      "clash_atom_fraction": 0.1376666691650947,
+      "clash_energy": 4.000653062353828e-05,
+      "min_distance": 1.8363429860273996,
+      "qed_connected": 0.5740588234329776,
+      "sa_connected": 5.385912035841319,
+      "actual_path": 1.1892218235611411,
+      "active_updates": 16.22,
+      "internal_pair_rmsd_vs_prior": 0.1697520817965339,
+      "ligand_com_to_pocket_com": 0.6492902233203253,
+      "contact_pairs_4A": 135.92666666666668,
+      "contact_pairs_6A": 648.3866666666667,
+      "ligand_contact_fraction_4A": 0.9603333314259846
+    }
+  ],
+  "paired_cluster_bootstrap": [
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "raw_pl_clash_atom_fraction",
+      "mean": 0.03566666709880034,
+      "ci_low": 0.02500000193466743,
+      "ci_high": 0.047000001271565756,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "raw_pl_clash_energy",
+      "mean": -6.740137120362959e-05,
+      "ci_low": -0.00010871705413727806,
+      "ci_high": -3.3178077750702794e-05,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "connected_num",
+      "mean": 0.006666666666666669,
+      "ci_low": -0.06,
+      "ci_high": 0.07333333333333333,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "reconstruction_num",
+      "mean": 0.006666666666666669,
+      "ci_low": -0.06,
+      "ci_high": 0.07333333333333333,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "qed",
+      "mean": -0.01469037460975145,
+      "ci_low": -0.037084617259858434,
+      "ci_high": 0.007680093542166786,
+      "pockets": 41
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "sa_raw",
+      "mean": 0.012655655613307249,
+      "ci_low": -0.11128096666268723,
+      "ci_high": 0.14819354285054184,
+      "pockets": 41
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "actual_path_length",
+      "mean": -0.16531382606353268,
+      "ci_low": -0.2162296566625126,
+      "ci_high": -0.11594978038621227,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "internal_pair_rmsd_vs_prior",
+      "mean": -0.1015583055710052,
+      "ci_low": -0.13521108801225157,
+      "ci_high": -0.07094398338739016,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "ligand_com_to_pocket_com",
+      "mean": 0.007844667236010232,
+      "ci_low": 0.000805872802933057,
+      "ci_high": 0.015452287591993796,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "contact_pairs_4A",
+      "mean": 1.4266666666666665,
+      "ci_low": 0.6866666666666665,
+      "ci_high": 2.2266666666666666,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "contact_pairs_6A",
+      "mean": 0.4866666666666668,
+      "ci_low": -0.8266666666666667,
+      "ci_high": 1.8534999999999857,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_uniform_peak",
+      "metric": "ligand_contact_fraction_4A",
+      "mean": -0.0009999998410542804,
+      "ci_low": -0.002666666905085246,
+      "ci_high": 0.0006666672229766846,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "raw_pl_clash_atom_fraction",
+      "mean": -0.0880000025033951,
+      "ci_low": -0.11533333619435628,
+      "ci_high": -0.0626666682952394,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "raw_pl_clash_energy",
+      "mean": -0.00047514435631147196,
+      "ci_low": -0.0007173035289015165,
+      "ci_high": -0.0002696721991671422,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "connected_num",
+      "mean": 0.06,
+      "ci_low": 0.0,
+      "ci_high": 0.12,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "reconstruction_num",
+      "mean": 0.05333333333333333,
+      "ci_low": -1.1102230246251566e-18,
+      "ci_high": 0.1133333333333333,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "qed",
+      "mean": -0.010113838421782565,
+      "ci_low": -0.028463258297492106,
+      "ci_high": 0.0067907782685524476,
+      "pockets": 41
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "sa_raw",
+      "mean": -0.1453027759572697,
+      "ci_low": -0.307859995475208,
+      "ci_high": -0.005522501358645758,
+      "pockets": 41
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "actual_path_length",
+      "mean": 1.1892218235611411,
+      "ci_low": 0.907326545090131,
+      "ci_high": 1.4946289457736273,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "internal_pair_rmsd_vs_prior",
+      "mean": 0.1697520817965339,
+      "ci_low": 0.1266548229973554,
+      "ci_high": 0.2165543153956757,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "ligand_com_to_pocket_com",
+      "mean": -0.025774809966484704,
+      "ci_low": -0.038822658752401665,
+      "ci_high": -0.01373054668555658,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "contact_pairs_4A",
+      "mean": -0.7933333333333334,
+      "ci_low": -1.7066666666666668,
+      "ci_high": 0.04666666666666672,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "contact_pairs_6A",
+      "mean": -4.506666666666667,
+      "ci_low": -6.693333333333333,
+      "ci_high": -2.693333333333334,
+      "pockets": 50
+    },
+    {
+      "contrast": "window_50_80_s035_vs_prior_only",
+      "metric": "ligand_contact_fraction_4A",
+      "mean": 0.000333333412806193,
+      "ci_low": 0.0,
+      "ci_high": 0.0010000002384185792,
+      "pockets": 50
+    }
+  ],
+  "interpretation_boundary": [
+    "independent of strength selection",
+    "raw generated coordinates",
+    "lower mean clash energy can coexist with more shallow clashing atoms",
+    "no docking or minimization"
+  ]
+}

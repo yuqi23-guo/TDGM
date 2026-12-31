@@ -1,0 +1,12 @@
+frame_id,progress_pct,diffusion_time_label,trajectory_index,trajectory_length,pdb_file
+0,0,100,0,100,c009_1_frame00_t100.pdb
+1,10,90,10,100,c009_1_frame01_t090.pdb
+2,20,80,20,100,c009_1_frame02_t080.pdb
+3,30,70,30,100,c009_1_frame03_t070.pdb
+4,40,60,40,100,c009_1_frame04_t060.pdb
+5,50,50,50,100,c009_1_frame05_t050.pdb
+6,60,40,59,100,c009_1_frame06_t040.pdb
+7,70,30,69,100,c009_1_frame07_t030.pdb
+8,80,20,79,100,c009_1_frame08_t020.pdb
+9,90,10,89,100,c009_1_frame09_t010.pdb
+10,100,0,99,100,c009_1_frame10_t000.pdb

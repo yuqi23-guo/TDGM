@@ -1,0 +1,5 @@
+Guidance,Mean_s,Median_s,Q1_s,Q3_s
+Prior only,1.6013,1.6103,1.5669,1.6319
+"Uniform, matched budget",1.6965,1.7004,1.6452,1.7373
+"Uniform, strong",1.694,1.696,1.6592,1.7305
+Window,1.6337,1.6374,1.5959,1.6692

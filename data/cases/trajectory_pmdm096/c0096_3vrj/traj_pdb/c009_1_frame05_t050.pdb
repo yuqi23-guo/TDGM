@@ -1,0 +1,22 @@
+REMARK ligand trajectory frame exported from PMDM sampling
+HETATM    1  O   LIG A   1      -0.863   2.752  -1.929  1.00  0.00           O
+HETATM    2  C   LIG A   1       0.609  -2.690   3.425  1.00  0.00           C
+HETATM    3  S   LIG A   1      -0.009   2.184  -2.687  1.00  0.00           S
+HETATM    4  C   LIG A   1       0.568  -1.577   4.143  1.00  0.00           C
+HETATM    5  C   LIG A   1       0.052  -0.080  -1.950  1.00  0.00           C
+HETATM    6  F   LIG A   1       0.017  -0.179  -3.481  1.00  0.00           F
+HETATM    7  C   LIG A   1      -1.192  -0.303  -1.281  1.00  0.00           C
+HETATM    8  O   LIG A   1       0.138   2.468  -3.734  1.00  0.00           O
+HETATM    9  C   LIG A   1      -0.647  -0.634  -0.085  1.00  0.00           C
+HETATM   10  C   LIG A   1       0.815   1.373  -0.124  1.00  0.00           C
+HETATM   11  C   LIG A   1       1.117   1.260  -1.815  1.00  0.00           C
+HETATM   12  C   LIG A   1      -0.929  -2.143   1.840  1.00  0.00           C
+HETATM   13  C   LIG A   1       0.926  -0.322   0.315  1.00  0.00           C
+HETATM   14  C   LIG A   1      -0.711  -0.700   2.463  1.00  0.00           C
+HETATM   15  C   LIG A   1       0.831  -2.365   1.739  1.00  0.00           C
+HETATM   16  C   LIG A   1       0.500   0.067   2.070  1.00  0.00           C
+HETATM   17  C   LIG A   1      -1.223  -1.758   0.326  1.00  0.00           C
+HETATM   18  C   LIG A   1       0.326   1.646   1.422  1.00  0.00           C
+HETATM   19  C   LIG A   1       1.191  -0.501   3.039  1.00  0.00           C
+HETATM   20  F   LIG A   1      -1.517   1.503  -3.697  1.00  0.00           F
+END
